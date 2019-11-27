@@ -1,0 +1,3 @@
+Tenemos una wiki malvada ejejejeje. 
+
+![OOF](https://www.google.com/imgres?imgurl=https%3A%2F%2Ftr.rbxcdn.com%2Fc61bc088311dcfe2206c2ba071db2392%2F420%2F420%2FDecal%2FPng&imgrefurl=https%3A%2F%2Fwww.roblox.com%2Flibrary%2F1051348921%2FOOF&tbnid=0LW0AUiPCgMnOM&vet=12ahUKEwjuzZafl4vmAhUZJxQKHUAwDZ8QMygEegUIARDiAQ..i&docid=snTArIWZ6wwdTM&w=420&h=420&q=oof&ved=2ahUKEwjuzZafl4vmAhUZJxQKHUAwDZ8QMygEegUIARDiAQ)
