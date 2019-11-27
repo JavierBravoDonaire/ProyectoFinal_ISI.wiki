@@ -1,1 +1,2 @@
 page
+[[images/database.png]]
