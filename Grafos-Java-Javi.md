@@ -9,6 +9,12 @@ La clase In nos aporta lo necesario para poder leer strings o numeros desde entr
     - readLine: lee una linea entera
     - readString: lee string a string
     - isEmpty: para detectar el final de un fichero por ejemplo.
+* **StdIn.java:**
+Conjunto de distintos métodos para leer distintos tipos de datos de entrada estándar únicamente.
+* **StdOut.java:**
+Conjunto de distintos métodos pero en este caso para imprimir en la salida estándar
+* **Queue.java:**
+Nos dota de una lista FIFO
 * **PathFinder.java:**
 * **Graph.java:**
 En esta clase tenemos algunos métodos para la creación y representación de grafos. Consta de dos constructores:
