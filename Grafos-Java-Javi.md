@@ -65,10 +65,10 @@ Documento de texto plano en el que queda descrito un grafo de la siguiente maner
     B C
     B H
 
-    Es decir, por cada línea del fichero tenemos varios arcos (en este ejemplo sólo uno), que relacionan el nodo
-    al que se está haciendo referencia con los nodos que estén a su derecha (Mirar más arriba la documentación
-    graph.java). El grafo de este ejemplo sería el siguiente:
-    ![](https://raw.githubusercontent.com/JavierBravoDonaire/ProyectoFinal_ISI/develg5/IMG_2227.jpg)
+Es decir, por cada línea del fichero tenemos varios arcos (en este ejemplo sólo uno), que relacionan el nodo
+al que se está haciendo referencia con los nodos que estén a su derecha (Mirar más arriba la documentación
+graph.java). El grafo de este ejemplo sería el siguiente:
+![](https://raw.githubusercontent.com/JavierBravoDonaire/ProyectoFinal_ISI/develg5/IMG_2227.jpg)
 
 Delimitador que separa los nodos del fichero anterior.
 * **Performer.java:**
