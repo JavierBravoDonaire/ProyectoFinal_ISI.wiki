@@ -32,4 +32,8 @@ Nos dota de distintos métodos:
     - averagePathLength: promedio de las distancias entre los vértices del grafo.
     - maxDegree: devuelve el número máximo de grados que tiene un vértice.
     - clusteringCoefficient
+* **Performer.java:**
+Programa de ayuda que pone en uso todo lo visto anteriormente en graph y smallWorld. Lo combina creando un grafo leyendo de un fichero y imprime valores en la salida estandar usando StdOut y los métodos de smallWorld.
+* **IndexGraph.java:**
+Ejemplo en código que crea grafo a partir de fichero y pinta en la salida estándar cada vértice y sus adyacentes. 
 * **BaconHistogram.java:**
