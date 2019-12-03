@@ -3,6 +3,13 @@
 Esta clase provee métodos para crear un set con sus "keys" con las funciones añadir, borrar, contiene, encontrar máximo y mínimos. Implementa además su propio método equals y toString. Esta clase se usará más adelante en la clase graph para guardar los vértices vecinos de un vértice.
 * **ST.java:**
 Al igual que la clase SET tiene sus propios métodos pero en este caso representa una tabla de símbolos ordenados de parejas de "keys". Esta clase se usará para mantener una lista de los vértices y todos sus vértices vecinos para poder obtener así la relación entre estos. Los almacena alfabéticamente.
+* **In.java:**
+La clase In nos aporta lo necesario para poder leer strings o numeros desde entrada estándar, un fichero o una url. Para nuestra práctica podemos usar las de fichero o incluso la de url para obtener las puntuaciones según hemos hablado en un issue. Métodos interesantes:
+    - readAll
+    - readLine: lee una linea entera
+    - readString: lee string a string
+    - isEmpty: para detectar el final de un fichero por ejemplo.
+* **PathFinder.java:**
 * **Graph.java:**
 En esta clase tenemos algunos métodos para la creación y representación de grafos. Consta de dos constructores:
     - Un constructor sin parámetros el cual creará un grafo vacío.
