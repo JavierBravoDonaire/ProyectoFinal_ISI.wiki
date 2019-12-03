@@ -37,3 +37,4 @@ Programa de ayuda que pone en uso todo lo visto anteriormente en graph y smallWo
 * **IndexGraph.java:**
 Ejemplo en código que crea grafo a partir de fichero y pinta en la salida estándar cada vértice y sus adyacentes. 
 * **BaconHistogram.java:**
+_En proceso_
