@@ -31,6 +31,7 @@ Entrada:
     ![](https://raw.githubusercontent.com/JavierBravoDonaire/ProyectoFinal_ISI/develg5/IMG_2228.jpg)
 
 Salida:
+
     LAX
        JFK
        ORD
