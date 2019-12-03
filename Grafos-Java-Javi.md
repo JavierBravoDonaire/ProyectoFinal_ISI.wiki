@@ -1,3 +1,12 @@
-# Explicación de grafos y metodos en java
-
+# Explicación de grafos y métodos en java
+* **SET.java:**
+Esta clase provee métodos para crear un set con sus "keys" con las funciones añadir, borrar, contiene, encontrar máximo y mínimos. Implementa además su propio método equals y toString. Esta clase se usará más adelante en la clase graph para guardar los vértices vecinos de un vértice.
+* **ST.java:**
+Al igual que la clase SET tiene sus propios métodos pero en este caso representa una tabla de símbolos ordenados de parejas de "keys". Esta clase se usará para mantener una lista de los vértices y todos sus vértices vecinos para poder obtener así la relación entre estos. Los almacena alfabéticamente.
 * **Graph.java:**
+En esta clase tenemos algunos métodos para la creación y representación de grafos. Consta de dos constructores:
+    - Un constructor sin parámetros el cual creará un grafo vacío.
+    - Un constructor que recibe un fichero de texto y un delimitador. Este puede resultar de utilidad para la tarea que tenemos asignada.
+    En el caso de tener un fichero, a partir del delimitador se irán obteniendo los diferentes String (realizando splits por linea) que se convertirán en los vértices de nuestro grafo (Cada actor se convertirá en un vértice en nuestro caso). La clase graph nos aporta el método addEdge que se encarga de crear arcos entre los distintos vértices. Tiene en cuenta que ese arco ya exista y en caso contrario, lo crea (creando por dentro los vértices si no existían) y aumentando el valor de la variable E que lleva la cuenta del número de arcos que tenemos.
+Una vez creados todos los vértices y arcos entre nuestros actores nos provee de la función toString que nos permite pintar el grafo, aunque también nos provee el código para hacerlo de forma manual usando dos iteradores (uno para los vértices y otro para los vértices adyacentes a este (los que están unidos a él por un arco)).
+* **BaconHistogram.java:**
