@@ -14,12 +14,17 @@ Conjunto de distintos métodos para leer distintos tipos de datos de entrada est
 * **StdOut.java:**
 Conjunto de distintos métodos pero en este caso para imprimir en la salida estándar
 * **Queue.java:**
-Nos dota de una lista FIFO
-* **PathFinder.java:**
+Nos dota de una lista FIFO con su propio iterador que nos permite ver cuantos elementos hay en la cola, sacar el primero y añadir más.
+* **Stack.java:**
+Nos dota de una lista LIFO, el primero que entra será el último que sale. Tiene métodos para ver el número de items en la pila, ver el que está en la cima de la pila, añadir a la pila y sacar de la pila.
 * **Graph.java:**
 En esta clase tenemos algunos métodos para la creación y representación de grafos. Consta de dos constructores:
     - Un constructor sin parámetros el cual creará un grafo vacío.
     - Un constructor que recibe un fichero de texto y un delimitador. Este puede resultar de utilidad para la tarea que tenemos asignada.
     En el caso de tener un fichero, a partir del delimitador se irán obteniendo los diferentes String (realizando splits por linea) que se convertirán en los vértices de nuestro grafo (Cada actor se convertirá en un vértice en nuestro caso). La clase graph nos aporta el método addEdge que se encarga de crear arcos entre los distintos vértices. Tiene en cuenta que ese arco ya exista y en caso contrario, lo crea (creando por dentro los vértices si no existían) y aumentando el valor de la variable E que lleva la cuenta del número de arcos que tenemos.
 Una vez creados todos los vértices y arcos entre nuestros actores nos provee de la función toString que nos permite pintar el grafo, aunque también nos provee el código para hacerlo de forma manual usando dos iteradores (uno para los vértices y otro para los vértices adyacentes a este (los que están unidos a él por un arco)).
+
+* **PathFinder.java:**
+Usando la clase ST creamos dos relaciones, una para la distancia entre vértices y otra para la ruta más corta entre dos vértices. Solo tiene un constructor el cual necesita el grafo y el string que será el vértice del que queremos obtener la ruta. Este constructor crea una queue en la que añade el vértice e inicializa la relación de distancia con el vértice y la distancia a cero. Además, itera sobre el vértice consiguiendo sus adyacentes (gracias al método de la clase graph) añadiendo en la queue los vertices adyacentes e insertandolos en la relación de distancia  y previo aumentando la distancia. También, proporciona métodos para la búsqueda de rutas entre vértices y la distancia entre estos. Esta clase será de utilidad para ver distancias entre actor@s.
+* **SmallWorld.java:**
 * **BaconHistogram.java:**
