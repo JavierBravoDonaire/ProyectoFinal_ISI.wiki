@@ -31,21 +31,21 @@ Entrada:
     ![](https://raw.githubusercontent.com/JavierBravoDonaire/ProyectoFinal_ISI/develg5/IMG_2228.jpg)
 
 Salida:
-LAX
-   JFK
-   ORD
-   PHX
-   LAX
-distance 3
-MCO
-   JFK
-   MCO
-distance 1
-DFW
-   JFK
-   ORD
-   DFW
-distance 2
+    LAX
+       JFK
+       ORD
+       PHX
+       LAX
+    distance 3
+    MCO
+       JFK
+       MCO
+    distance 1
+    DFW
+       JFK
+       ORD
+       DFW
+    distance 2
 
 * **SmallWorld.java:**
 Nos dota de distintos métodos:
