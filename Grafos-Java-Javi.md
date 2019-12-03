@@ -27,10 +27,10 @@ Una vez creados todos los vértices y arcos entre nuestros actores nos provee de
 * **PathFinder.java:**
 Usando la clase ST creamos dos relaciones, una para la distancia entre vértices y otra para la ruta más corta entre dos vértices. Solo tiene un constructor el cual necesita el grafo y el string que será el vértice del que queremos obtener la ruta. Este constructor crea una queue en la que añade el vértice e inicializa la relación de distancia con el vértice y la distancia a cero. Además, itera sobre el vértice consiguiendo sus adyacentes (gracias al método de la clase graph) añadiendo en la queue los vertices adyacentes e insertandolos en la relación de distancia  y previo aumentando la distancia. También, proporciona métodos para la búsqueda de rutas entre vértices y la distancia entre estos. Esta clase será de utilidad para ver distancias entre actor@s.
 
-    - Entrada:
+Entrada:
     ![](https://raw.githubusercontent.com/JavierBravoDonaire/ProyectoFinal_ISI/develg5/IMG_2228.jpg)
 
-    - Salida:
+Salida:
 LAX
    JFK
    ORD
@@ -55,7 +55,7 @@ Nos dota de distintos métodos:
     - clusteringCoefficient
 
 Recibe 2 parámetos a la entrada:
-    - Documento de texto plano en el que queda descrito un grafo de la siguiente manera:
+Documento de texto plano en el que queda descrito un grafo de la siguiente manera:
 
     A B
     A C
@@ -70,7 +70,7 @@ Recibe 2 parámetos a la entrada:
     graph.java). El grafo de este ejemplo sería el siguiente:
     ![](https://raw.githubusercontent.com/JavierBravoDonaire/ProyectoFinal_ISI/develg5/IMG_2227.jpg)
 
-    - Delimitador que separa los nodos del fichero anterior.
+Delimitador que separa los nodos del fichero anterior.
 * **Performer.java:**
 Programa de ayuda que pone en uso todo lo visto anteriormente en graph y smallWorld. Lo combina creando un grafo leyendo de un fichero y imprime valores en la salida estandar usando StdOut y los métodos de smallWorld.
 
@@ -84,7 +84,7 @@ Crea un histograma donde los valores son las todas las distancias existentes has
 
 Recibe como entrada el grafo (en formato texto). NOTA: El delimitador se considera '/'
 
-    - Salida:
+Salida:
  *    0        1
  *    1     2083
  *    2   187072
