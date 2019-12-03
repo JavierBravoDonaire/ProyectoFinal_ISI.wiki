@@ -27,4 +27,9 @@ Una vez creados todos los vértices y arcos entre nuestros actores nos provee de
 * **PathFinder.java:**
 Usando la clase ST creamos dos relaciones, una para la distancia entre vértices y otra para la ruta más corta entre dos vértices. Solo tiene un constructor el cual necesita el grafo y el string que será el vértice del que queremos obtener la ruta. Este constructor crea una queue en la que añade el vértice e inicializa la relación de distancia con el vértice y la distancia a cero. Además, itera sobre el vértice consiguiendo sus adyacentes (gracias al método de la clase graph) añadiendo en la queue los vertices adyacentes e insertandolos en la relación de distancia  y previo aumentando la distancia. También, proporciona métodos para la búsqueda de rutas entre vértices y la distancia entre estos. Esta clase será de utilidad para ver distancias entre actor@s.
 * **SmallWorld.java:**
+Nos dota de distintos métodos:
+    - averageDegree: a partir del grafo nos dice el promedio de los grados de vértice (los grados son el numero de arcos que tiene un vértice).
+    - averagePathLength: promedio de las distancias entre los vértices del grafo.
+    - maxDegree: devuelve el número máximo de grados que tiene un vértice.
+    - clusteringCoefficient
 * **BaconHistogram.java:**
