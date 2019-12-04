@@ -1,0 +1,1 @@
+He conseguido que funcione nuestra build del server en el servidor y en travis https://peliculasurjc.herokuapp.com/welcome sin embargo, hay un segundo travis en github actions que me dice que algo está mal pero no está mal el otro travis lo dice. Me estaré volviendo loco? Dos travis? El Ying y el Yang?
