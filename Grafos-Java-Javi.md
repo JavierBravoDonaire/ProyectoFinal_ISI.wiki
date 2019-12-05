@@ -21,6 +21,7 @@ Nos dota de una lista LIFO, el primero que entra será el último que sale. Tien
 En esta clase tenemos algunos métodos para la creación y representación de grafos. Consta de dos constructores:
     - Un constructor sin parámetros el cual creará un grafo vacío.
     - Un constructor que recibe un fichero de texto y un delimitador. Este puede resultar de utilidad para la tarea que tenemos asignada.
+
     En el caso de tener un fichero, a partir del delimitador se irán obteniendo los diferentes String (realizando splits por linea) que se convertirán en los vértices de nuestro grafo (Cada actor se convertirá en un vértice en nuestro caso). La clase graph nos aporta el método addEdge que se encarga de crear arcos entre los distintos vértices. Tiene en cuenta que ese arco ya exista y en caso contrario, lo crea (creando por dentro los vértices si no existían) y aumentando el valor de la variable E que lleva la cuenta del número de arcos que tenemos.
 Una vez creados todos los vértices y arcos entre nuestros actores nos provee de la función toString que nos permite pintar el grafo, aunque también nos provee el código para hacerlo de forma manual usando dos iteradores (uno para los vértices y otro para los vértices adyacentes a este (los que están unidos a él por un arco)).
 
