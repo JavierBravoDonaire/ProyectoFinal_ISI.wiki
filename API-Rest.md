@@ -11,5 +11,6 @@
 
     | Método     | URL                 | Función    |
     | ---------- | ----------          | ---------- |
-    | GET        | /peliculas/crearTabla           | Crea la tabla de peliculas   |
+    | GET        | /peliculas/uploadTable          | Devuelve un formulario que pide un archivo .txt |
+    | POST       | /peliculas/upload   | Crear la tabla pero borra si existía para no crear conflicto
     | GET        | /peliculas/selectAll                  | devuelve una lista de todas las películas |
