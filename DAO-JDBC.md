@@ -6,5 +6,5 @@
 
 * **DAO:** Dentro de la carpeta DAO hay dos carpetas:
 
-    * Interfaces:
+    * Interfaces: En esta carpeta se encuentran las interfaces que implementarán las clases DAO. La clase GenericDAO contiene los métodos que deben implementar todas las clases que se creen (sin excepción). Todas las demás interfaces que se creen deben extender esta clase genérica (la de relaciones no es necesario ya que no necesita todos los métodos) y si es necesario declarar más métodos para esa clase _(Ejemplo: PeliculasDAO contiene un método (que no extiende del genérico) llamado selectAllWhereActor que recibe como parámetro un string nombre del actor y devuelve una lista con las peliculas en las que aparece ese nombre)._
     * Implementaciones:
