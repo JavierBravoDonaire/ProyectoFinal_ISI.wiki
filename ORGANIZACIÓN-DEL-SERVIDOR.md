@@ -1,0 +1,13 @@
+Puesto que todo el servidor tiene que estar montado sobre una única clase MAIN, el hecho de controlar bien los endpoints de la aplicación es esencial. Para ello proponemos lo siguiente:
+
+Desde el Main podemos agrupar paths en base a cosas comunes y llamar después a los diferentes controladores. Lo primero que queremos controlar serán las tablas asi que desde la url "/" pasamos a una función que en base al nombre de la tabla se lo pasa a su propio controlador.
+
+* **Controladores:**  Atiende peticiones a los endpoints definidos en la API REST y proporciona una respuesta a dichas peticiones. Por ejemplo, en **ActoresController** de momento podemos responder a /actores/selectAll, /actores/uploadTable y /actores/upload.
+
+    Dependiendo la peticion se devolverá una respuesta html (se pensó devolver también un json pero podemos implementarlo más adelante). Las llamadas a nuestras clases DAO se realizarán desde el service de cada tabla. _Ejemplo: si queremos conseguir todos los actores (devolverá una lista de personas) se llama al método del servicio que devuelve todos los actores y en el resultado se guardan los datos en formato html (gracias al método toHTMLString facilita el paso de una entidad a una respuesta), solo queda devolver el resultado al usuario._
+
+    El controlador, adicionalmente, va a ser la clave para poder jugar con las querys y parametros más complicadas. Por ejemplo. Como es normal, solo un administrador debe ser capaz de hacer un uploadtable, por eso en la llamada /peliculas/uploadTable?key=**** el controlador recogera el parámetro key y si coincide con la clave, accederá al formulario adecuado. Otro ejemplo es que en la url /peliculas/selectAll podemos llamar a todas las películas o, con el parámetro actor, hacer una llamada a todas las películas de cierto actor /peliculas/selectAll?actor=x. Como es el mismo endpoint se implementa en el mismo método pero analizando el/los parámetro/s. Cada una de éstas dos llamará a distintos servicios en el service.
+
+* **Service:** Los métodos de este bloque se invocan desde los controller para pelearse con la base de datos y extraer la respuesta. Aquí se encuentra por ejemplo getAllActores que devuelve la lista de personas que hemos mencionado en el controlador.
+
+* **ProyectoFinal:** Aquí se encuentra el Main del proyecto. Primero se establece la conexión con heroku (getHerokuAssignedPort) y después se ofrecen los endpoints (API REST) que da servicio nuestra aplicación. Para cada endpoint se usa un controlador distinto. Los endpoints que no reconozca nuestra aplicación serán redirigidos a /welcome (de momento).
