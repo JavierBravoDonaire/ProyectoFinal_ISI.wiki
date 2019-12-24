@@ -11,6 +11,6 @@
 
 * **Service:**
 
-* **Controladores:**
+* **Controladores:**  Atiende peticiones a los endpoints definidos en la API REST y proporciona una respuesta a dichas peticiones. Por ejemplo, en ActoresController de momento podemos responder a /actores/selectAll, /actores/uploadTable y /actores/upload. /upload es un post ya que es la respuesta a un formulario. Dependiendo la peticion se devolverá una respuesta html (se pensó devolver también un json pero podemos implementarlo más adelante). Las llamadas a la base de datos se realiza desde el service, por lo que un atributo de la clase controller es un service. _Ejemplo: si queremos conseguir todos los actores (devolverá una lista de personas) se llama al método del servicio que devuelve todos los actores y en el resultado se guardan los datos en formato html (gracias al método toHTMLString que deben tener todas las entidades), solo queda devolver el resultado al usuario._
 
 * **ProyectoFinal:** Aquí se encuentra el Main del proyecto. Primero se establece la conexión con heroku (getHerokuAssignedPort) y después se ofrecen los endpoints (API REST) que da servicio nuestra aplicación. Para cada endpoint se usa un controlador distinto. Los endpoints que no reconozca nuestra aplicación serán redirigidos a /welcome (de momento).
