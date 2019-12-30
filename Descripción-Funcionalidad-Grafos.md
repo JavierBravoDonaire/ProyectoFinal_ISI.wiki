@@ -12,7 +12,9 @@ Dividiremos el proceso de obtención de actores recomendados en 6 pasos:
     - Número de películas en las que ha participado el actor.
     - Popularidad de los actores con los que ha colaborado.
 
-    La popularidad será un número decimal que vendrá definido por la siguiente fórmula: $$p=\frac{n+m}{2}$$ donde
+    La popularidad será un número decimal que vendrá definido por la siguiente fórmula:
+    ![equation](https://latex.codecogs.com/gif.latex?p%3D%5Cfrac%7Bn&plus;m%7D%7B2%7D)
+    donde
     * _p_ representa la popularidad de un actor en concreto.
     * _n_ representa el número de películas en las que ha participado ese actor.
     * _m_ representa la media de las películas en las que han participado los actores con los que ha colaborado.
