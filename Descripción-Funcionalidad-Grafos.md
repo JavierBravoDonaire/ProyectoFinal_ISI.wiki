@@ -11,6 +11,7 @@ Dividiremos el proceso de obtención de actores recomendados en 6 pasos:
 2. **Cálculo de popularidades**: Calcularemos la popularidad que tiene cada actor en el grafo. Esta popularidad depende de dos factores fundamentales:
     * Número de películas en las que ha participado el actor.
     * Popularidad de los actores con los que ha colaborado.
+
 La popularidad será un número decimal que vendrá definido por la siguiente fórmula: $$p=\frac{n+m}{2}$$ donde
     * _p_ representa la popularidad de un actor en concreto.
     * _n_ representa el número de películas en las que ha participado ese actor.
