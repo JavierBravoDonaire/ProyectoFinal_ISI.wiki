@@ -1,0 +1,1 @@
+Falta hacerlo resistente frente a palabras vacías o null, (se consigue mirando si película está vacía, por ejemplo)
